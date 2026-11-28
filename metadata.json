@@ -1,0 +1,6 @@
+{
+  "name": "Shipping Label Sheet Maker",
+  "description": "Công cụ local ghép và in hàng loạt ảnh nhãn vận chuyển lên giấy A4 (9 nhãn/trang) và xuất PDF nhiều trang trực tiếp trên trình duyệt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
